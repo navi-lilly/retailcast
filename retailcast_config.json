@@ -3,6 +3,8 @@
   "metric": "mean_rmsse",
   "horizon_days": 28,
   "n_series": 60,
+  "run_command": "python pipeline.py --config retailcast_config.json",
+  "entrypoint": "pipeline.py",
 
   "paths": {
     "data_dir": "./data",

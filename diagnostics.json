@@ -3,7 +3,7 @@
     {
       "objective": "tweedie",
       "tweedie_variance_power": 1.1,
-      "mean_rmsse": 0.8177466940901507,
+      "mean_rmsse": 0.8509994515583734,
       "params": {
         "objective": "tweedie",
         "learning_rate": 0.05,
@@ -13,47 +13,6 @@
         "seed": 42,
         "tweedie_variance_power": 1.1
       }
-    },
-    {
-      "objective": "tweedie",
-      "tweedie_variance_power": 1.3,
-      "mean_rmsse": 0.8216548435910134,
-      "params": {
-        "objective": "tweedie",
-        "learning_rate": 0.05,
-        "num_leaves": 63,
-        "min_data_in_leaf": 50,
-        "verbosity": -1,
-        "seed": 42,
-        "tweedie_variance_power": 1.3
-      }
-    },
-    {
-      "objective": "tweedie",
-      "tweedie_variance_power": 1.5,
-      "mean_rmsse": 0.8179871100044828,
-      "params": {
-        "objective": "tweedie",
-        "learning_rate": 0.05,
-        "num_leaves": 63,
-        "min_data_in_leaf": 50,
-        "verbosity": -1,
-        "seed": 42,
-        "tweedie_variance_power": 1.5
-      }
-    },
-    {
-      "objective": "l2",
-      "tweedie_variance_power": null,
-      "mean_rmsse": 0.831646014722979,
-      "params": {
-        "objective": "l2",
-        "learning_rate": 0.05,
-        "num_leaves": 63,
-        "min_data_in_leaf": 50,
-        "verbosity": -1,
-        "seed": 42
-      }
     }
   ],
   "chosen_hyperparameters": {
@@ -61,7 +20,7 @@
     "tweedie_variance_power": 1.1
   },
   "cv_mean_rmsse_by_method": {
-    "lgbm": 0.8432707574474426,
+    "lgbm": 0.8700493354585577,
     "naive": 1.1179091518578879,
     "seasonal_naive": 1.1005251312096613,
     "vendor_alone": 0.9501632023536107
@@ -74,43 +33,43 @@
   "worst_10_series_rmsse_lgbm": [
     [
       "HOMECARE_2_AGARBATTI_TN_3_validation",
-      2.329472986712437
+      2.4555959315014446
     ],
     [
       "HOMECARE_2_AGARBATTI_MH_3_validation",
-      2.1161764570940744
+      2.2486587691857185
     ],
     [
       "HOMECARE_2_AGARBATTI_MH_4_validation",
-      1.8434211854231106
-    ],
-    [
-      "HOMECARE_2_AGARBATTI_MH_1_validation",
-      1.607606474266035
-    ],
-    [
-      "HOMECARE_2_AGARBATTI_KA_1_validation",
-      1.5341346439253103
-    ],
-    [
-      "HOMECARE_2_AGARBATTI_KA_3_validation",
-      1.5172853714234324
+      1.799043770567715
     ],
     [
       "GROCERY_3_ATTA_MH_2_validation",
-      1.4883178050887187
+      1.6530810087132917
     ],
     [
-      "HOMECARE_1_DETERGENT_KA_2_validation",
-      1.3868417252546494
+      "HOMECARE_2_AGARBATTI_MH_1_validation",
+      1.6220560852062909
+    ],
+    [
+      "HOMECARE_2_AGARBATTI_KA_1_validation",
+      1.513037927580661
+    ],
+    [
+      "HOMECARE_2_AGARBATTI_KA_3_validation",
+      1.4986458854626923
     ],
     [
       "GROCERY_3_ATTA_TN_3_validation",
-      1.3607262813189525
+      1.4601281841287193
+    ],
+    [
+      "HOMECARE_1_DETERGENT_KA_2_validation",
+      1.4392963752148826
     ],
     [
       "HOMECARE_2_AGARBATTI_KA_2_validation",
-      1.3495728180183493
+      1.3475879219427218
     ]
   ],
   "regime_counts": {
@@ -998,28 +957,28 @@
   "ensemble_alpha_by_regime": {
     "stockout": 0.25,
     "stable": 0.0,
-    "launch": 0.0
+    "launch": 0.25
   },
   "ensemble_alpha_search_detail": {
     "stockout": {
-      "0.0": 0.9475543493963366,
-      "0.25": 0.9379712846739509,
-      "0.5": 0.9497261741731219,
-      "0.75": 0.9820911984826104,
+      "0.0": 0.974535802467922,
+      "0.25": 0.9598923496200842,
+      "0.5": 0.9646855768155608,
+      "0.75": 0.9893821235369049,
       "1.0": 1.0326577845813119
     },
     "stable": {
-      "0.0": 0.41739985963173637,
-      "0.25": 0.4200819617411247,
-      "0.5": 0.4512610777239596,
-      "0.75": 0.5103581224444307,
+      "0.0": 0.44451813055552386,
+      "0.25": 0.4447225491083902,
+      "0.5": 0.46913353498635924,
+      "0.75": 0.5186212642537857,
       "1.0": 0.5886240594050653
     },
     "launch": {
-      "0.0": 0.8124975213006781,
-      "0.25": 0.8227792200569982,
-      "0.5": 0.8502549296193559,
-      "0.75": 0.8923208527781633,
+      "0.0": 0.8382604412542609,
+      "0.25": 0.8334597470920561,
+      "0.5": 0.8520084205549209,
+      "0.75": 0.8910372360507725,
       "1.0": 0.9459876566653257
     }
   },
@@ -1093,5 +1052,5 @@
     }
   },
   "self_check_problems": [],
-  "runtime_seconds": 89.3
+  "runtime_seconds": 12.1
 }
