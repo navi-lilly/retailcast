@@ -8,7 +8,7 @@ decision; this README covers only how to run the code.
 ## Setup
 
 ```bash
-cd /Users/L110528/Documents/Work/Test/retailcast
+cd /retailcast
 python3 -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
@@ -22,7 +22,7 @@ it once via Homebrew:
 brew install libomp
 ```
 
-Data is read from `../starter_kit/data/` (sibling directory) — nothing here needs
+Data is read from `./data/` (sibling directory) — nothing here needs
 copying; `retailcast_config.json` points at it by relative path.
 
 ## Run
@@ -71,8 +71,8 @@ Useful overrides: `--data-dir`, `--out`.
 ## Validate before submitting
 
 ```bash
-python3 ../starter_kit/validate_format.py --submission submission.csv \
-    --sample ../starter_kit/data/sample_submission.csv
+python3 validate_format.py --submission submission.csv \
+    --sample ./data/sample_submission.csv
 ```
 
 `pipeline.py` also runs an equivalent structural self-check inline and reports
