@@ -1,0 +1,1097 @@
+{
+  "hyperparameter_search": [
+    {
+      "objective": "tweedie",
+      "tweedie_variance_power": 1.1,
+      "mean_rmsse": 0.8177466940901507,
+      "params": {
+        "objective": "tweedie",
+        "learning_rate": 0.05,
+        "num_leaves": 63,
+        "min_data_in_leaf": 50,
+        "verbosity": -1,
+        "seed": 42,
+        "tweedie_variance_power": 1.1
+      }
+    },
+    {
+      "objective": "tweedie",
+      "tweedie_variance_power": 1.3,
+      "mean_rmsse": 0.8216548435910134,
+      "params": {
+        "objective": "tweedie",
+        "learning_rate": 0.05,
+        "num_leaves": 63,
+        "min_data_in_leaf": 50,
+        "verbosity": -1,
+        "seed": 42,
+        "tweedie_variance_power": 1.3
+      }
+    },
+    {
+      "objective": "tweedie",
+      "tweedie_variance_power": 1.5,
+      "mean_rmsse": 0.8179871100044828,
+      "params": {
+        "objective": "tweedie",
+        "learning_rate": 0.05,
+        "num_leaves": 63,
+        "min_data_in_leaf": 50,
+        "verbosity": -1,
+        "seed": 42,
+        "tweedie_variance_power": 1.5
+      }
+    },
+    {
+      "objective": "l2",
+      "tweedie_variance_power": null,
+      "mean_rmsse": 0.831646014722979,
+      "params": {
+        "objective": "l2",
+        "learning_rate": 0.05,
+        "num_leaves": 63,
+        "min_data_in_leaf": 50,
+        "verbosity": -1,
+        "seed": 42
+      }
+    }
+  ],
+  "chosen_hyperparameters": {
+    "objective": "tweedie",
+    "tweedie_variance_power": 1.1
+  },
+  "cv_mean_rmsse_by_method": {
+    "lgbm": 0.8432707574474426,
+    "naive": 1.1179091518578879,
+    "seasonal_naive": 1.1005251312096613,
+    "vendor_alone": 0.9501632023536107
+  },
+  "cv_fold_cutoffs": [
+    1885,
+    1857,
+    1829
+  ],
+  "worst_10_series_rmsse_lgbm": [
+    [
+      "HOMECARE_2_AGARBATTI_TN_3_validation",
+      2.329472986712437
+    ],
+    [
+      "HOMECARE_2_AGARBATTI_MH_3_validation",
+      2.1161764570940744
+    ],
+    [
+      "HOMECARE_2_AGARBATTI_MH_4_validation",
+      1.8434211854231106
+    ],
+    [
+      "HOMECARE_2_AGARBATTI_MH_1_validation",
+      1.607606474266035
+    ],
+    [
+      "HOMECARE_2_AGARBATTI_KA_1_validation",
+      1.5341346439253103
+    ],
+    [
+      "HOMECARE_2_AGARBATTI_KA_3_validation",
+      1.5172853714234324
+    ],
+    [
+      "GROCERY_3_ATTA_MH_2_validation",
+      1.4883178050887187
+    ],
+    [
+      "HOMECARE_1_DETERGENT_KA_2_validation",
+      1.3868417252546494
+    ],
+    [
+      "GROCERY_3_ATTA_TN_3_validation",
+      1.3607262813189525
+    ],
+    [
+      "HOMECARE_2_AGARBATTI_KA_2_validation",
+      1.3495728180183493
+    ]
+  ],
+  "regime_counts": {
+    "launch": 11,
+    "stockout": 40,
+    "stable": 9
+  },
+  "regime_by_series": {
+    "ELECTRONICS_1_CABLE_KA_1_validation": "stockout",
+    "ELECTRONICS_1_CABLE_KA_2_validation": "stockout",
+    "ELECTRONICS_1_CABLE_KA_3_validation": "stockout",
+    "ELECTRONICS_1_CABLE_MH_1_validation": "stockout",
+    "ELECTRONICS_1_CABLE_MH_2_validation": "stockout",
+    "ELECTRONICS_1_CABLE_MH_3_validation": "stockout",
+    "ELECTRONICS_1_CABLE_MH_4_validation": "stockout",
+    "ELECTRONICS_1_CABLE_TN_1_validation": "stockout",
+    "ELECTRONICS_1_CABLE_TN_2_validation": "stockout",
+    "ELECTRONICS_1_CABLE_TN_3_validation": "stockout",
+    "ELECTRONICS_1_CHARGER_KA_1_validation": "stockout",
+    "ELECTRONICS_1_CHARGER_KA_2_validation": "stable",
+    "ELECTRONICS_1_CHARGER_KA_3_validation": "stable",
+    "ELECTRONICS_1_CHARGER_MH_1_validation": "stockout",
+    "ELECTRONICS_1_CHARGER_MH_2_validation": "stable",
+    "ELECTRONICS_1_CHARGER_MH_3_validation": "stable",
+    "ELECTRONICS_1_CHARGER_MH_4_validation": "stockout",
+    "ELECTRONICS_1_CHARGER_TN_1_validation": "stockout",
+    "ELECTRONICS_1_CHARGER_TN_2_validation": "stockout",
+    "ELECTRONICS_1_CHARGER_TN_3_validation": "stockout",
+    "GROCERY_3_ATTA_KA_1_validation": "stockout",
+    "GROCERY_3_ATTA_KA_2_validation": "stockout",
+    "GROCERY_3_ATTA_KA_3_validation": "stockout",
+    "GROCERY_3_ATTA_MH_1_validation": "stockout",
+    "GROCERY_3_ATTA_MH_2_validation": "stockout",
+    "GROCERY_3_ATTA_MH_3_validation": "stable",
+    "GROCERY_3_ATTA_MH_4_validation": "stockout",
+    "GROCERY_3_ATTA_TN_1_validation": "stockout",
+    "GROCERY_3_ATTA_TN_2_validation": "stockout",
+    "GROCERY_3_ATTA_TN_3_validation": "stockout",
+    "GROCERY_3_PICKLE_KA_1_validation": "stable",
+    "GROCERY_3_PICKLE_KA_2_validation": "stable",
+    "GROCERY_3_PICKLE_KA_3_validation": "stable",
+    "GROCERY_3_PICKLE_MH_1_validation": "stockout",
+    "GROCERY_3_PICKLE_MH_2_validation": "stockout",
+    "GROCERY_3_PICKLE_MH_3_validation": "stable",
+    "GROCERY_3_PICKLE_MH_4_validation": "stockout",
+    "GROCERY_3_PICKLE_TN_1_validation": "stockout",
+    "GROCERY_3_PICKLE_TN_2_validation": "launch",
+    "GROCERY_3_PICKLE_TN_3_validation": "stockout",
+    "HOMECARE_1_DETERGENT_KA_1_validation": "launch",
+    "HOMECARE_1_DETERGENT_KA_2_validation": "launch",
+    "HOMECARE_1_DETERGENT_KA_3_validation": "launch",
+    "HOMECARE_1_DETERGENT_MH_1_validation": "launch",
+    "HOMECARE_1_DETERGENT_MH_2_validation": "launch",
+    "HOMECARE_1_DETERGENT_MH_3_validation": "launch",
+    "HOMECARE_1_DETERGENT_MH_4_validation": "launch",
+    "HOMECARE_1_DETERGENT_TN_1_validation": "launch",
+    "HOMECARE_1_DETERGENT_TN_2_validation": "launch",
+    "HOMECARE_1_DETERGENT_TN_3_validation": "launch",
+    "HOMECARE_2_AGARBATTI_KA_1_validation": "stockout",
+    "HOMECARE_2_AGARBATTI_KA_2_validation": "stockout",
+    "HOMECARE_2_AGARBATTI_KA_3_validation": "stockout",
+    "HOMECARE_2_AGARBATTI_MH_1_validation": "stockout",
+    "HOMECARE_2_AGARBATTI_MH_2_validation": "stockout",
+    "HOMECARE_2_AGARBATTI_MH_3_validation": "stockout",
+    "HOMECARE_2_AGARBATTI_MH_4_validation": "stockout",
+    "HOMECARE_2_AGARBATTI_TN_1_validation": "stockout",
+    "HOMECARE_2_AGARBATTI_TN_2_validation": "stockout",
+    "HOMECARE_2_AGARBATTI_TN_3_validation": "stockout"
+  },
+  "onset_day_by_series": {
+    "ELECTRONICS_1_CABLE_KA_1_validation": 1,
+    "ELECTRONICS_1_CABLE_KA_2_validation": 1,
+    "ELECTRONICS_1_CABLE_KA_3_validation": 1,
+    "ELECTRONICS_1_CABLE_MH_1_validation": 1,
+    "ELECTRONICS_1_CABLE_MH_2_validation": 1,
+    "ELECTRONICS_1_CABLE_MH_3_validation": 1,
+    "ELECTRONICS_1_CABLE_MH_4_validation": 1,
+    "ELECTRONICS_1_CABLE_TN_1_validation": 1,
+    "ELECTRONICS_1_CABLE_TN_2_validation": 1,
+    "ELECTRONICS_1_CABLE_TN_3_validation": 1,
+    "ELECTRONICS_1_CHARGER_KA_1_validation": 1,
+    "ELECTRONICS_1_CHARGER_KA_2_validation": 1,
+    "ELECTRONICS_1_CHARGER_KA_3_validation": 1,
+    "ELECTRONICS_1_CHARGER_MH_1_validation": 1,
+    "ELECTRONICS_1_CHARGER_MH_2_validation": 1,
+    "ELECTRONICS_1_CHARGER_MH_3_validation": 1,
+    "ELECTRONICS_1_CHARGER_MH_4_validation": 1,
+    "ELECTRONICS_1_CHARGER_TN_1_validation": 1,
+    "ELECTRONICS_1_CHARGER_TN_2_validation": 1,
+    "ELECTRONICS_1_CHARGER_TN_3_validation": 1,
+    "GROCERY_3_ATTA_KA_1_validation": 1,
+    "GROCERY_3_ATTA_KA_2_validation": 1,
+    "GROCERY_3_ATTA_KA_3_validation": 1,
+    "GROCERY_3_ATTA_MH_1_validation": 1,
+    "GROCERY_3_ATTA_MH_2_validation": 1,
+    "GROCERY_3_ATTA_MH_3_validation": 1,
+    "GROCERY_3_ATTA_MH_4_validation": 1,
+    "GROCERY_3_ATTA_TN_1_validation": 1,
+    "GROCERY_3_ATTA_TN_2_validation": 1,
+    "GROCERY_3_ATTA_TN_3_validation": 1,
+    "GROCERY_3_PICKLE_KA_1_validation": 1,
+    "GROCERY_3_PICKLE_KA_2_validation": 1,
+    "GROCERY_3_PICKLE_KA_3_validation": 1,
+    "GROCERY_3_PICKLE_MH_1_validation": 1,
+    "GROCERY_3_PICKLE_MH_2_validation": 1,
+    "GROCERY_3_PICKLE_MH_3_validation": 1,
+    "GROCERY_3_PICKLE_MH_4_validation": 1,
+    "GROCERY_3_PICKLE_TN_1_validation": 1,
+    "GROCERY_3_PICKLE_TN_2_validation": 121,
+    "GROCERY_3_PICKLE_TN_3_validation": 1,
+    "HOMECARE_1_DETERGENT_KA_1_validation": 485,
+    "HOMECARE_1_DETERGENT_KA_2_validation": 497,
+    "HOMECARE_1_DETERGENT_KA_3_validation": 469,
+    "HOMECARE_1_DETERGENT_MH_1_validation": 492,
+    "HOMECARE_1_DETERGENT_MH_2_validation": 481,
+    "HOMECARE_1_DETERGENT_MH_3_validation": 482,
+    "HOMECARE_1_DETERGENT_MH_4_validation": 485,
+    "HOMECARE_1_DETERGENT_TN_1_validation": 484,
+    "HOMECARE_1_DETERGENT_TN_2_validation": 484,
+    "HOMECARE_1_DETERGENT_TN_3_validation": 486,
+    "HOMECARE_2_AGARBATTI_KA_1_validation": 1,
+    "HOMECARE_2_AGARBATTI_KA_2_validation": 1,
+    "HOMECARE_2_AGARBATTI_KA_3_validation": 1,
+    "HOMECARE_2_AGARBATTI_MH_1_validation": 1,
+    "HOMECARE_2_AGARBATTI_MH_2_validation": 1,
+    "HOMECARE_2_AGARBATTI_MH_3_validation": 1,
+    "HOMECARE_2_AGARBATTI_MH_4_validation": 1,
+    "HOMECARE_2_AGARBATTI_TN_1_validation": 1,
+    "HOMECARE_2_AGARBATTI_TN_2_validation": 1,
+    "HOMECARE_2_AGARBATTI_TN_3_validation": 1
+  },
+  "stockout_holes_by_series": {
+    "ELECTRONICS_1_CABLE_KA_1_validation": [
+      [
+        567,
+        628
+      ],
+      [
+        1029,
+        1115
+      ],
+      [
+        1129,
+        1200
+      ],
+      [
+        1348,
+        1459
+      ]
+    ],
+    "ELECTRONICS_1_CABLE_KA_2_validation": [
+      [
+        569,
+        655
+      ],
+      [
+        1055,
+        1170
+      ],
+      [
+        1213,
+        1300
+      ],
+      [
+        1306,
+        1481
+      ]
+    ],
+    "ELECTRONICS_1_CABLE_KA_3_validation": [
+      [
+        552,
+        667
+      ],
+      [
+        983,
+        1067
+      ],
+      [
+        1404,
+        1485
+      ]
+    ],
+    "ELECTRONICS_1_CABLE_MH_1_validation": [
+      [
+        1062,
+        1195
+      ],
+      [
+        1340,
+        1401
+      ]
+    ],
+    "ELECTRONICS_1_CABLE_MH_2_validation": [
+      [
+        561,
+        637
+      ],
+      [
+        970,
+        1030
+      ],
+      [
+        1066,
+        1133
+      ],
+      [
+        1156,
+        1281
+      ],
+      [
+        1334,
+        1399
+      ]
+    ],
+    "ELECTRONICS_1_CABLE_MH_3_validation": [
+      [
+        1124,
+        1216
+      ],
+      [
+        1309,
+        1392
+      ]
+    ],
+    "ELECTRONICS_1_CABLE_MH_4_validation": [
+      [
+        1023,
+        1088
+      ],
+      [
+        1224,
+        1374
+      ]
+    ],
+    "ELECTRONICS_1_CABLE_TN_1_validation": [
+      [
+        555,
+        655
+      ],
+      [
+        989,
+        1071
+      ],
+      [
+        1123,
+        1270
+      ],
+      [
+        1333,
+        1407
+      ]
+    ],
+    "ELECTRONICS_1_CABLE_TN_2_validation": [
+      [
+        568,
+        630
+      ],
+      [
+        1046,
+        1158
+      ],
+      [
+        1304,
+        1373
+      ],
+      [
+        1695,
+        1798
+      ]
+    ],
+    "ELECTRONICS_1_CABLE_TN_3_validation": [
+      [
+        1110,
+        1173
+      ],
+      [
+        1297,
+        1419
+      ]
+    ],
+    "ELECTRONICS_1_CHARGER_KA_1_validation": [
+      [
+        575,
+        700
+      ]
+    ],
+    "ELECTRONICS_1_CHARGER_KA_2_validation": [],
+    "ELECTRONICS_1_CHARGER_KA_3_validation": [],
+    "ELECTRONICS_1_CHARGER_MH_1_validation": [
+      [
+        624,
+        697
+      ]
+    ],
+    "ELECTRONICS_1_CHARGER_MH_2_validation": [],
+    "ELECTRONICS_1_CHARGER_MH_3_validation": [],
+    "ELECTRONICS_1_CHARGER_MH_4_validation": [
+      [
+        566,
+        661
+      ]
+    ],
+    "ELECTRONICS_1_CHARGER_TN_1_validation": [
+      [
+        607,
+        704
+      ]
+    ],
+    "ELECTRONICS_1_CHARGER_TN_2_validation": [
+      [
+        577,
+        657
+      ]
+    ],
+    "ELECTRONICS_1_CHARGER_TN_3_validation": [
+      [
+        583,
+        647
+      ]
+    ],
+    "GROCERY_3_ATTA_KA_1_validation": [
+      [
+        39,
+        192
+      ]
+    ],
+    "GROCERY_3_ATTA_KA_2_validation": [
+      [
+        39,
+        138
+      ],
+      [
+        140,
+        215
+      ]
+    ],
+    "GROCERY_3_ATTA_KA_3_validation": [
+      [
+        38,
+        210
+      ]
+    ],
+    "GROCERY_3_ATTA_MH_1_validation": [
+      [
+        86,
+        200
+      ]
+    ],
+    "GROCERY_3_ATTA_MH_2_validation": [
+      [
+        99,
+        211
+      ]
+    ],
+    "GROCERY_3_ATTA_MH_3_validation": [],
+    "GROCERY_3_ATTA_MH_4_validation": [
+      [
+        39,
+        111
+      ]
+    ],
+    "GROCERY_3_ATTA_TN_1_validation": [
+      [
+        149,
+        210
+      ]
+    ],
+    "GROCERY_3_ATTA_TN_2_validation": [
+      [
+        38,
+        156
+      ]
+    ],
+    "GROCERY_3_ATTA_TN_3_validation": [
+      [
+        92,
+        173
+      ]
+    ],
+    "GROCERY_3_PICKLE_KA_1_validation": [],
+    "GROCERY_3_PICKLE_KA_2_validation": [],
+    "GROCERY_3_PICKLE_KA_3_validation": [],
+    "GROCERY_3_PICKLE_MH_1_validation": [
+      [
+        683,
+        744
+      ]
+    ],
+    "GROCERY_3_PICKLE_MH_2_validation": [
+      [
+        570,
+        707
+      ]
+    ],
+    "GROCERY_3_PICKLE_MH_3_validation": [],
+    "GROCERY_3_PICKLE_MH_4_validation": [
+      [
+        574,
+        653
+      ]
+    ],
+    "GROCERY_3_PICKLE_TN_1_validation": [
+      [
+        571,
+        665
+      ]
+    ],
+    "GROCERY_3_PICKLE_TN_2_validation": [
+      [
+        22,
+        95
+      ]
+    ],
+    "GROCERY_3_PICKLE_TN_3_validation": [
+      [
+        554,
+        643
+      ],
+      [
+        694,
+        769
+      ]
+    ],
+    "HOMECARE_1_DETERGENT_KA_1_validation": [
+      [
+        48,
+        147
+      ],
+      [
+        225,
+        299
+      ],
+      [
+        390,
+        453
+      ]
+    ],
+    "HOMECARE_1_DETERGENT_KA_2_validation": [
+      [
+        70,
+        170
+      ],
+      [
+        172,
+        243
+      ],
+      [
+        259,
+        403
+      ]
+    ],
+    "HOMECARE_1_DETERGENT_KA_3_validation": [
+      [
+        117,
+        221
+      ],
+      [
+        234,
+        307
+      ],
+      [
+        309,
+        393
+      ]
+    ],
+    "HOMECARE_1_DETERGENT_MH_1_validation": [
+      [
+        26,
+        111
+      ],
+      [
+        113,
+        223
+      ],
+      [
+        225,
+        287
+      ],
+      [
+        394,
+        471
+      ]
+    ],
+    "HOMECARE_1_DETERGENT_MH_2_validation": [
+      [
+        56,
+        148
+      ],
+      [
+        199,
+        343
+      ],
+      [
+        385,
+        463
+      ]
+    ],
+    "HOMECARE_1_DETERGENT_MH_3_validation": [
+      [
+        227,
+        323
+      ],
+      [
+        325,
+        428
+      ]
+    ],
+    "HOMECARE_1_DETERGENT_MH_4_validation": [
+      [
+        13,
+        123
+      ],
+      [
+        125,
+        187
+      ],
+      [
+        229,
+        289
+      ],
+      [
+        291,
+        355
+      ],
+      [
+        357,
+        422
+      ]
+    ],
+    "HOMECARE_1_DETERGENT_TN_1_validation": [
+      [
+        390,
+        463
+      ]
+    ],
+    "HOMECARE_1_DETERGENT_TN_2_validation": [
+      [
+        188,
+        343
+      ]
+    ],
+    "HOMECARE_1_DETERGENT_TN_3_validation": [
+      [
+        53,
+        182
+      ],
+      [
+        396,
+        466
+      ]
+    ],
+    "HOMECARE_2_AGARBATTI_KA_1_validation": [
+      [
+        160,
+        263
+      ],
+      [
+        440,
+        529
+      ],
+      [
+        587,
+        647
+      ],
+      [
+        765,
+        841
+      ],
+      [
+        843,
+        940
+      ],
+      [
+        942,
+        1079
+      ],
+      [
+        1081,
+        1173
+      ],
+      [
+        1175,
+        1273
+      ]
+    ],
+    "HOMECARE_2_AGARBATTI_KA_2_validation": [
+      [
+        150,
+        273
+      ],
+      [
+        418,
+        485
+      ],
+      [
+        567,
+        731
+      ],
+      [
+        733,
+        952
+      ],
+      [
+        965,
+        1181
+      ],
+      [
+        1200,
+        1303
+      ]
+    ],
+    "HOMECARE_2_AGARBATTI_KA_3_validation": [
+      [
+        45,
+        177
+      ],
+      [
+        436,
+        496
+      ],
+      [
+        509,
+        618
+      ],
+      [
+        640,
+        707
+      ],
+      [
+        795,
+        869
+      ],
+      [
+        871,
+        942
+      ],
+      [
+        1026,
+        1152
+      ],
+      [
+        1189,
+        1252
+      ]
+    ],
+    "HOMECARE_2_AGARBATTI_MH_1_validation": [
+      [
+        175,
+        248
+      ],
+      [
+        250,
+        320
+      ],
+      [
+        467,
+        573
+      ],
+      [
+        589,
+        671
+      ],
+      [
+        683,
+        756
+      ],
+      [
+        758,
+        828
+      ],
+      [
+        996,
+        1135
+      ],
+      [
+        1160,
+        1222
+      ]
+    ],
+    "HOMECARE_2_AGARBATTI_MH_2_validation": [
+      [
+        47,
+        131
+      ],
+      [
+        133,
+        250
+      ],
+      [
+        252,
+        408
+      ],
+      [
+        430,
+        535
+      ],
+      [
+        587,
+        652
+      ],
+      [
+        654,
+        734
+      ],
+      [
+        854,
+        956
+      ],
+      [
+        1038,
+        1153
+      ],
+      [
+        1228,
+        1287
+      ]
+    ],
+    "HOMECARE_2_AGARBATTI_MH_3_validation": [
+      [
+        3,
+        91
+      ],
+      [
+        146,
+        270
+      ],
+      [
+        272,
+        418
+      ],
+      [
+        456,
+        639
+      ],
+      [
+        641,
+        700
+      ],
+      [
+        738,
+        799
+      ],
+      [
+        802,
+        893
+      ],
+      [
+        935,
+        1116
+      ],
+      [
+        1178,
+        1287
+      ]
+    ],
+    "HOMECARE_2_AGARBATTI_MH_4_validation": [
+      [
+        279,
+        356
+      ],
+      [
+        469,
+        574
+      ],
+      [
+        576,
+        645
+      ],
+      [
+        790,
+        1100
+      ],
+      [
+        1102,
+        1184
+      ]
+    ],
+    "HOMECARE_2_AGARBATTI_TN_1_validation": [
+      [
+        68,
+        177
+      ],
+      [
+        205,
+        266
+      ],
+      [
+        313,
+        404
+      ],
+      [
+        558,
+        652
+      ],
+      [
+        682,
+        753
+      ],
+      [
+        786,
+        850
+      ],
+      [
+        1016,
+        1186
+      ],
+      [
+        1188,
+        1273
+      ]
+    ],
+    "HOMECARE_2_AGARBATTI_TN_2_validation": [
+      [
+        77,
+        181
+      ],
+      [
+        190,
+        292
+      ],
+      [
+        297,
+        360
+      ],
+      [
+        461,
+        527
+      ],
+      [
+        562,
+        646
+      ],
+      [
+        759,
+        855
+      ],
+      [
+        968,
+        1033
+      ],
+      [
+        1035,
+        1113
+      ],
+      [
+        1127,
+        1254
+      ]
+    ],
+    "HOMECARE_2_AGARBATTI_TN_3_validation": [
+      [
+        37,
+        208
+      ],
+      [
+        210,
+        270
+      ],
+      [
+        315,
+        388
+      ],
+      [
+        390,
+        453
+      ],
+      [
+        508,
+        627
+      ],
+      [
+        701,
+        775
+      ],
+      [
+        861,
+        1171
+      ],
+      [
+        1221,
+        1290
+      ]
+    ]
+  },
+  "ensemble_alpha_by_regime": {
+    "stockout": 0.25,
+    "stable": 0.0,
+    "launch": 0.0
+  },
+  "ensemble_alpha_search_detail": {
+    "stockout": {
+      "0.0": 0.9475543493963366,
+      "0.25": 0.9379712846739509,
+      "0.5": 0.9497261741731219,
+      "0.75": 0.9820911984826104,
+      "1.0": 1.0326577845813119
+    },
+    "stable": {
+      "0.0": 0.41739985963173637,
+      "0.25": 0.4200819617411247,
+      "0.5": 0.4512610777239596,
+      "0.75": 0.5103581224444307,
+      "1.0": 0.5886240594050653
+    },
+    "launch": {
+      "0.0": 0.8124975213006781,
+      "0.25": 0.8227792200569982,
+      "0.5": 0.8502549296193559,
+      "0.75": 0.8923208527781633,
+      "1.0": 0.9459876566653257
+    }
+  },
+  "event_snap_lift": {
+    "baseline_non_event_ratio": 1.0372985796322987,
+    "snap_lift_ratio_by_flag": {
+      "0": 1.0357012841806383,
+      "1": 1.0676595045317687
+    },
+    "event_lift_ratio": {
+      "Christmas": {
+        "mean_ratio": 1.48045015492643,
+        "historical_occurrences": 264
+      },
+      "Diwali": {
+        "mean_ratio": 1.4978954488538072,
+        "historical_occurrences": 260
+      },
+      "Dussehra": {
+        "mean_ratio": 1.2702915238235377,
+        "historical_occurrences": 249
+      },
+      "Eid_al_Fitr": {
+        "mean_ratio": 1.365887884243916,
+        "historical_occurrences": 262
+      },
+      "Gandhi_Jayanti": {
+        "mean_ratio": 1.0161754144624537,
+        "historical_occurrences": 246
+      },
+      "Ganesh_Chaturthi": {
+        "mean_ratio": 1.3054144697024208,
+        "historical_occurrences": 255
+      },
+      "Holi": {
+        "mean_ratio": 1.232735606038657,
+        "historical_occurrences": 318
+      },
+      "IPL_Final": {
+        "mean_ratio": 1.2694503528063823,
+        "historical_occurrences": 202
+      },
+      "Independence_Day": {
+        "mean_ratio": 1.1612915942211457,
+        "historical_occurrences": 272
+      },
+      "New_Year": {
+        "mean_ratio": 1.4853301223582156,
+        "historical_occurrences": 263
+      },
+      "Onam": {
+        "mean_ratio": 1.2743871407558152,
+        "historical_occurrences": 248
+      },
+      "Pongal": {
+        "mean_ratio": 1.1861580790202733,
+        "historical_occurrences": 304
+      },
+      "Raksha_Bandhan": {
+        "mean_ratio": 1.2491616902229217,
+        "historical_occurrences": 262
+      },
+      "Ram_Navami": {
+        "mean_ratio": 1.0725281543179064,
+        "historical_occurrences": 252
+      },
+      "Republic_Day": {
+        "mean_ratio": 1.0704333905697232,
+        "historical_occurrences": 311
+      }
+    }
+  },
+  "self_check_problems": [],
+  "runtime_seconds": 89.3
+}
